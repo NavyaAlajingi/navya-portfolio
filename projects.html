@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Projects</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Poppins, sans-serif;
+  color:white;
+
+  background: radial-gradient(circle at 20% 30%, #1e3a8a, transparent 40%),
+              radial-gradient(circle at 80% 70%, #9333ea, transparent 40%),
+              #0a0f1c;
+}
+body::before{
+  content:"";
+  position:fixed;
+  width:300px;
+  height:300px;
+  background:#60a5fa;
+  filter:blur(120px);
+  top:-50px;
+  left:-50px;
+  opacity:0.3;
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  width:300px;
+  height:300px;
+  background:#9333ea;
+  filter:blur(120px);
+  bottom:-50px;
+  right:-50px;
+  opacity:0.3;
+}
+/* NAV */
+nav{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  background:#020617;
+  padding:15px;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+/* CONTAINER */
+.container{
+  padding:40px;
+  max-width:1000px;
+  margin:auto;
+}
+
+/* 🔥 CARD LAYOUT */
+.card{
+  display:flex;
+  align-items:center;
+  gap:25px;
+  background:#111827;
+  border-radius:20px;
+  margin-bottom:50px;
+  padding:20px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 15px 40px rgba(96,165,250,0.3);
+}
+
+/* REVERSE */
+.reverse{
+  flex-direction:row-reverse;
+}
+
+/* IMAGE SECTION */
+.image-box{
+  width:45%;
+}
+
+.project-main{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:15px;
+}
+
+/* SMALL IMAGES */
+.project-gallery{
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+}
+
+.project-gallery img{
+  width:50%;
+  height:110px;
+  object-fit:contain;
+  background:#020617;
+  border-radius:10px;
+  padding:5px;
+}
+
+/* CONTENT */
+.content{
+  width:55%;
+}
+
+/* TEXT */
+h2{
+  color:#60a5fa;
+  margin-bottom:10px;
+}
+
+/* BUTTON */
+.btn{
+  background:#60a5fa;
+  color:black;
+  padding:8px 15px;
+  border-radius:20px;
+  text-decoration:none;
+  display:inline-block;
+  margin-top:15px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#9333ea;
+  color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="education.html">Education</a>
+<a href="projects.html">Projects</a>
+<a href="experience.html">Experience</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<!-- 💳 FRAUD PROJECT -->
+<div class="card">
+
+<div class="image-box">
+<img src="fraud-project1.png" class="project-main">
+
+<div class="project-gallery">
+<img src="fraud-project2.png">
+<img src="fraud-project3.png">
+</div>
+</div>
+
+<div class="content">
+<h2>Credit Card Fraud Detection</h2>
+
+<p>
+Developed an Autoencoder-based Machine Learning model to detect fraudulent transactions in highly imbalanced datasets, achieving high accuracy by identifying anomaly patterns.
+</p>
+
+<p>
+Built a Streamlit web application for real-time fraud prediction with interactive data visualization and threshold-based detection.
+Used Python, TensorFlow/Keras, Pandas, and NumPy.
+</p>
+
+<a href="https://github.com/NavyaAlajingi/CreditCard-Fraud-Detection" target="_blank" class="btn">
+View on GitHub
+</a>
+
+</div>
+
+</div>
+
+<!-- 🌱 SKILL SPROUT -->
+<div class="card reverse">
+
+<div class="image-box">
+<img src="skillsprout-project1.png" class="project-main">
+
+<div class="project-gallery">
+<img src="skillsprout-project2.png">
+<img src="skillsprout-project3.png">
+</div>
+</div>
+
+<div class="content">
+<h2>Skill Sprout – Skill Sharing Platform</h2>
+
+<p>
+Designed and developed a full-stack web platform enabling users to share and learn skills collaboratively with secure authentication and role-based access control.
+</p>
+
+<p>
+Implemented REST APIs and responsive UI using Node.js, Express.js, MongoDB, HTML, CSS, and JavaScript, focusing on scalability and real-world usability.
+</p>
+
+<a href="https://github.com/NavyaAlajingi/Skill-Sprout" target="_blank" class="btn">
+View on GitHub
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
