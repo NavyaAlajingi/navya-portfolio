@@ -1,67 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Navya Portfolio</title>
-
+<title>Experience</title>
+<script src="navigation.js"></script>
 <style>
 body{
   margin:0;
   font-family:Poppins, sans-serif;
   color:white;
-  overflow:hidden;
 
-  background:#020617;
+  /* 🔥 CLEAN PROFESSIONAL BG */
+  background: linear-gradient(135deg, #020617, #0f172a);
 }
 
-/* 🔥 BLOBS */
-body::before,
-body::after{
-  content:"";
-  position:absolute;
-  width:400px;
-  height:400px;
-  border-radius:50%;
-  filter:blur(140px);
-  opacity:0.5;
-  z-index:0;
-}
-
-body::before{
-  background:#60a5fa;
-  top:5%;
-  left:5%;
-}
-
-body::after{
-  background:#9333ea;
-  bottom:5%;
-  right:5%;
-}
-
-/* 🔵 FLOATING BUBBLES */
-.bubble{
-  position:absolute;
-  border-radius:50%;
-  opacity:0.15;
-  backdrop-filter:blur(2px);
-  animation:float 8s ease-in-out infinite;
-}
-
-/* LEFT SIDE */
-.b1{width:80px;height:80px;left:5%;top:30%;background:#60a5fa;}
-.b2{width:50px;height:50px;left:10%;top:60%;background:#9333ea;animation-delay:2s;}
-
-/* RIGHT SIDE */
-.b3{width:70px;height:70px;right:5%;top:40%;background:#9333ea;}
-.b4{width:40px;height:40px;right:10%;top:70%;background:#60a5fa;animation-delay:3s;}
-
-@keyframes float{
-  0%{transform:translateY(0);}
-  50%{transform:translateY(-25px);}
-  100%{transform:translateY(0);}
-}
-
-/* NAV */
+/* NAVBAR */
 nav{
   display:flex;
   justify-content:center;
@@ -69,92 +21,92 @@ nav{
   background:#020617;
   padding:15px;
   border-bottom:1px solid rgba(255,255,255,0.08);
-  position:relative;
-  z-index:2;
 }
 nav a{
   color:#cbd5f5;
   text-decoration:none;
+  font-size:0.95rem;
 }
 nav a:hover{
   color:#60a5fa;
 }
 
-/* HERO */
-.hero{
-  height:90vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  padding:20px;
-  position:relative;
-  z-index:2;
+/* CONTAINER */
+.container{
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
 }
 
-/* NAME */
-h1{
-  font-size:4rem;
+/* CARD */
+.card{
+  background: #111827;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  overflow: hidden;
+  transition: 0.4s;
+  width: 100%;
+}
+
+.card:hover{
+  transform:translateY(-8px) scale(1.02);
+  box-shadow:0 15px 40px rgba(96,165,250,0.25);
+}
+
+/* IMAGE */
+.main-img{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.content{
+  padding:25px;
+  line-height:1.7;
+}
+
+/* LOGO */
+.logo{
+  width:120px;
   margin-bottom:10px;
-
-  background: linear-gradient(90deg, #60a5fa, #9333ea, #f472b6);
-  -webkit-background-clip:text;
-  color:transparent;
-
-  text-shadow:0 0 25px rgba(147,51,234,0.3);
 }
 
-/* ROLE */
-.role{
-  font-size:1.3rem;
-  color:#cbd5f5;
-  margin-bottom:10px;
+/* HEADING */
+h2{
+  color:#60a5fa;
+  margin-bottom:5px;
 }
 
-/* SHORT DESC */
-.desc{
-  max-width:550px;
-  color:#9ca3af;
-  line-height:1.6;
+/* TAG */
+.tag{
+  font-size:0.8rem;
+  color:#94a3b8;
+  margin-left:10px;
 }
 
-/* BUTTONS */
-.btn-group{
-  margin-top:25px;
-}
-
+/* BUTTON */
 .btn{
   display:inline-block;
-  margin:10px;
-  padding:12px 22px;
-  border-radius:30px;
+  margin-top:15px;
+  margin-right:10px;
+  background:#60a5fa;
+  color:black;
+  padding:10px 18px;
+  border-radius:25px;
   text-decoration:none;
-
-  background:rgba(96,165,250,0.1);
-  color:#60a5fa;
-  border:1px solid rgba(96,165,250,0.3);
-
   transition:0.3s;
 }
 
 .btn:hover{
-  background:#60a5fa;
-  color:black;
-  transform:translateY(-3px) scale(1.05);
-  box-shadow:0 10px 25px rgba(96,165,250,0.3);
+  background:#9333ea;
+  color:white;
 }
 </style>
 
 </head>
 
 <body>
-
-<!-- 🔵 BUBBLES -->
-<div class="bubble b1"></div>
-<div class="bubble b2"></div>
-<div class="bubble b3"></div>
-<div class="bubble b4"></div>
 
 <nav>
 <a href="index.html">Home</a>
@@ -165,24 +117,79 @@ h1{
 <a href="contact.html">Contact</a>
 </nav>
 
-<div class="hero">
+<div class="container">
 
-<h1>Navya Alajingi</h1>
+<!-- 🔥 COGNIZANT -->
+<div class="card">
 
-<p class="role">
-Computer Science Engineer • AI & ML Focus
+<img src="cognizant-building.png" class="main-img">
+
+<div class="content">
+
+<img src="cognizant-logo.png" class="logo">
+
+<h2>
+Cognizant – Digital Nurture 4.0 (Full Stack Training)
+<span class="tag">• Virtual</span>
+</h2>
+
+<p>
+Completed an industry-oriented training program simulating real-world Software Development Lifecycle (SDLC).
+Worked on full-stack development using Java, Spring Boot, and ReactJS.
 </p>
 
-<p class="desc">
-Building intelligent systems and scalable applications with a focus on real-world impact and modern technologies.
+<p>
+Built scalable applications, developed REST APIs, and gained hands-on experience in enterprise-level development practices.
+Worked in Agile environments and used Git/GitHub for version control and collaboration.
 </p>
 
-<div class="btn-group">
-<a href="projects.html" class="btn">View Projects</a>
-<a href="contact.html" class="btn">Contact Me</a>
+<p>
+This experience strengthened my understanding of backend architecture, frontend integration, and real-world project workflows.
+</p>
+
+<a href="https://github.com/NavyaAlajingi/Digital-Nurture-4.0-ID-6405733" target="_blank" class="btn">
+View My Work
+</a>
+
+</div>
+</div>
+
+<!-- 🔥 CISCO -->
+<div class="card">
+
+<img src="cisco-building.png" class="main-img">
+
+<div class="content">
+
+<img src="cisco-logo.png" class="logo">
+
+<h2>
+Cisco – BOOST 5.0 Cybersecurity Program
+<span class="tag">• Virtual</span>
+</h2>
+
+<p>
+Successfully completed a 45-day global cybersecurity training program conducted by Cisco Women in Cybersecurity.
+Focused on networking, security fundamentals, and real-world attack simulations.
+</p>
+
+<p>
+Participated in Capture The Flag (CTF) challenges involving red teaming, OSINT, and endpoint exploitation.
+Worked with tools like Wireshark, Nmap, and CyberChef.
+</p>
+
+<p>
+This program enhanced my practical knowledge in cybersecurity, problem-solving, and analytical thinking.
+</p>
+
+<a href="cisco-certificate.pdf" target="_blank" class="btn">
+View My Certificate
+</a>
+
+</div>
 </div>
 
 </div>
-
+<script src="navigation.js"></script>
 </body>
 </html>
