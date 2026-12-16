@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -36,6 +37,7 @@ body::after{
   right:-50px;
   opacity:0.3;
 }
+
 /* NAV */
 nav{
   display:flex;
@@ -56,7 +58,7 @@ nav a{
   margin:auto;
 }
 
-/* 🔥 CARD LAYOUT */
+/* CARD LAYOUT */
 .card{
   display:flex;
   align-items:center;
@@ -117,21 +119,108 @@ h2{
   margin-bottom:10px;
 }
 
-/* BUTTON */
+/* TECHNOLOGY TAGS */
+.tech-heading{
+  color:#cbd5e1;
+  font-size:14px;
+  margin-top:15px;
+  margin-bottom:10px;
+}
+
+.tech-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+  margin-top:10px;
+}
+
+.tech{
+  display:inline-block;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:600;
+}
+
+.blue{
+  background:rgba(59,130,246,0.18);
+  color:#60a5fa;
+  border:1px solid rgba(96,165,250,0.4);
+}
+
+.green{
+  background:rgba(34,197,94,0.15);
+  color:#4ade80;
+  border:1px solid rgba(74,222,128,0.4);
+}
+
+.purple{
+  background:rgba(168,85,247,0.18);
+  color:#c084fc;
+  border:1px solid rgba(192,132,252,0.4);
+}
+
+.pink{
+  background:rgba(236,72,153,0.15);
+  color:#f472b6;
+  border:1px solid rgba(244,114,182,0.4);
+}
+
+.orange{
+  background:rgba(249,115,22,0.15);
+  color:#fb923c;
+  border:1px solid rgba(251,146,60,0.4);
+}
+
+/* SMALL BUTTON */
 .btn{
   background:#60a5fa;
   color:black;
-  padding:8px 15px;
+  padding:6px 12px;
   border-radius:20px;
   text-decoration:none;
   display:inline-block;
-  margin-top:15px;
+  font-size:12px;
+  font-weight:600;
   transition:0.3s;
 }
 
 .btn:hover{
   background:#9333ea;
   color:white;
+}
+
+.project-label{
+  background:rgba(96,165,250,0.15);
+  color:#60a5fa;
+  border:1px solid rgba(96,165,250,0.4);
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:600;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .container{
+    padding:20px;
+  }
+
+  .card,
+  .card.reverse{
+    flex-direction:column;
+  }
+
+  .image-box,
+  .content{
+    width:100%;
+  }
+
+  nav{
+    flex-wrap:wrap;
+    gap:12px;
+  }
 }
 </style>
 
@@ -150,6 +239,59 @@ h2{
 
 <div class="container">
 
+<!-- 🌿 GLAUCOMA PROJECT - LATEST FIRST -->
+<div class="card reverse">
+
+<div class="image-box">
+
+<img src="glaucoma-project1.png"
+     class="project-main"
+     alt="Glaucoma Grad-CAM heatmap">
+
+<div class="project-gallery">
+
+<img src="glaucoma-project2.png"
+     alt="Federated learning architecture for glaucoma detection">
+
+<img src="glaucoma-project3.png"
+     alt="Healthy eye and glaucoma retinal comparison">
+
+</div>
+</div>
+
+<div class="content">
+
+<h2>Early Detection of Glaucoma Using Federated Learning</h2>
+
+<p class="tech-heading">
+Deep Learning • Federated Learning • Medical AI
+</p>
+
+<p>
+Developed a deep learning-based system for early glaucoma detection using retinal fundus images from the EyePACS AIROGS-Light-V2 dataset.
+</p>
+
+<p>
+Implemented a hybrid DenseNet121 and Vision Transformer (ViT) model with Federated Learning using the Flower framework, enabling collaborative model training without sharing raw medical images.
+</p>
+
+<p>
+Integrated Grad-CAM for model explainability and developed a Streamlit-based interface for glaucoma prediction and visualization.
+</p>
+
+<div class="tech-tags">
+<span class="tech blue">DenseNet121 + ViT</span>
+<span class="tech green">Flower Framework</span>
+<span class="tech purple">Grad-CAM</span>
+<span class="tech pink">Streamlit</span>
+<span class="project-label">Academic Project</span>
+</div>
+
+</div>
+
+</div>
+
+
 <!-- 💳 FRAUD PROJECT -->
 <div class="card">
 
@@ -163,6 +305,7 @@ h2{
 </div>
 
 <div class="content">
+
 <h2>Credit Card Fraud Detection</h2>
 
 <p>
@@ -174,13 +317,23 @@ Built a Streamlit web application for real-time fraud prediction with interactiv
 Used Python, TensorFlow/Keras, Pandas, and NumPy.
 </p>
 
-<a href="https://github.com/NavyaAlajingi/CreditCard-Fraud-Detection" target="_blank" class="btn">
-View on GitHub
+<div class="tech-tags">
+<span class="tech blue">Python</span>
+<span class="tech green">TensorFlow / Keras</span>
+<span class="tech purple">Autoencoder</span>
+<span class="tech pink">Streamlit</span>
+<span class="tech orange">Pandas & NumPy</span>
+
+<a href="https://github.com/NavyaAlajingi/CreditCard-Fraud-Detection"
+   target="_blank" class="btn">
+View GitHub
 </a>
-
 </div>
 
 </div>
+
+</div>
+
 
 <!-- 🌱 SKILL SPROUT -->
 <div class="card reverse">
@@ -195,6 +348,7 @@ View on GitHub
 </div>
 
 <div class="content">
+
 <h2>Skill Sprout – Skill Sharing Platform</h2>
 
 <p>
@@ -205,9 +359,18 @@ Designed and developed a full-stack web platform enabling users to share and lea
 Implemented REST APIs and responsive UI using Node.js, Express.js, MongoDB, HTML, CSS, and JavaScript, focusing on scalability and real-world usability.
 </p>
 
-<a href="https://github.com/NavyaAlajingi/Skill-Sprout" target="_blank" class="btn">
-View on GitHub
+<div class="tech-tags">
+<span class="tech blue">HTML & CSS</span>
+<span class="tech green">JavaScript</span>
+<span class="tech purple">Node.js</span>
+<span class="tech pink">Express.js</span>
+<span class="tech orange">MongoDB</span>
+
+<a href="https://github.com/NavyaAlajingi/Skill-Sprout"
+   target="_blank" class="btn">
+View GitHub
 </a>
+</div>
 
 </div>
 
